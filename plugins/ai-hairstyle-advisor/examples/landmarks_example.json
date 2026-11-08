@@ -1,0 +1,12 @@
+{
+  "image": {"width":1200,"height":1600,"view":"front","frontal":true,"calibrated_cm_per_pixel":null},
+  "landmarks": {
+    "hairline":[600,300],"brow":[600,510],"nose_base":[600,730],"chin":[600,1015],
+    "cheek_left":[335,680],"cheek_right":[865,680],
+    "temple_left":[355,400],"temple_right":[845,400],
+    "jaw_left":[380,870],"jaw_right":[820,870]
+  },
+  "visibility":{"hairline":true,"chin":true},
+  "coordinate_uncertainty_px":5,
+  "physical_ear_chin_cm":null
+}

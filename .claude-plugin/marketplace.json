@@ -1,0 +1,15 @@
+{
+  "name": "hairstyle-tools",
+  "description": "Open source facial-proportion and barber-informed hairstyle recommendation plugins.",
+  "owner": {
+    "name": "LeonardSEO"
+  },
+  "plugins": [
+    {
+      "name": "ai-hairstyle-advisor",
+      "source": "./plugins/ai-hairstyle-advisor",
+      "description": "Adaptive, photo-grounded haircut analysis with proportion formulas, strict existing hair-length constraints, and an explainable top three.",
+      "version": "1.0.0"
+    }
+  ]
+}

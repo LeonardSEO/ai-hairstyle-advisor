@@ -1,0 +1,11 @@
+{
+  "photos": [
+    {"view":"front","usable":true,"hairline_visible":false,"note":"forehead and temples hidden under styled fringe"},
+    {"view":"left","usable":true}, {"view":"right","usable":true},
+    {"view":"back","usable":true}, {"view":"crown","usable":true}
+  ],
+  "observations": {
+    "hairline_known":false,"lengths_known":true,"current_styling_known":true,
+    "texture_known":true,"back_contour_known":true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "ai-hairstyle-advisor",
+  "displayName": "AI Hairstyle Advisor",
+  "version": "1.0.0",
+  "description": "Adaptive, photo-grounded haircut analysis with proportion formulas, strict existing hair-length constraints, and an explainable top three.",
+  "author": {
+    "name": "LeonardSEO"
+  },
+  "repository": "https://github.com/LeonardSEO/ai-hairstyle-advisor",
+  "homepage": "https://github.com/LeonardSEO/ai-hairstyle-advisor",
+  "license": "MIT",
+  "keywords": [
+    "hairstyle",
+    "haircut",
+    "barber",
+    "hairline",
+    "photo-analysis",
+    "looksmaxxing"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/LeonardSEO/ai-hairstyle-advisor#readme",
+  "supportUrl": "https://github.com/LeonardSEO/ai-hairstyle-advisor/issues",
+  "privacyPolicyUrl": "https://github.com/LeonardSEO/ai-hairstyle-advisor/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/LeonardSEO/ai-hairstyle-advisor/blob/main/TERMS.md"
+}

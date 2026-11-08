@@ -1,0 +1,96 @@
+{
+  "catalog": "men",
+  "review_complete": true,
+  "geometry": {
+    "face_length_to_cheek_width": 1.42,
+    "temple_to_cheek_width": 0.94,
+    "jaw_to_cheek_width": 0.83,
+    "facial_thirds": {
+      "upper": 0.36,
+      "middle": 0.3,
+      "lower": 0.34
+    }
+  },
+  "hair": {
+    "dry_available_cm": {
+      "top": {
+        "min": 6,
+        "max": 8
+      },
+      "front": {
+        "min": 6,
+        "max": 8
+      },
+      "sides": {
+        "min": 1,
+        "max": 2
+      },
+      "temples": {
+        "min": 1,
+        "max": 2
+      },
+      "crown": {
+        "min": 5,
+        "max": 7
+      },
+      "back": {
+        "min": 1,
+        "max": 2
+      },
+      "nape": {
+        "min": 0.5,
+        "max": 1
+      }
+    },
+    "texture": "straight",
+    "density": "medium",
+    "hairline_recession": 0.2,
+    "hairline_visibility": "observed",
+    "growth_pattern": "normal",
+    "dry_length_source": "user_measured",
+    "hairline_description": "mild symmetric temporal recessions (fictional)"
+  },
+  "skull": {
+    "flat_back": 0.2,
+    "prominent_occiput": 0.1,
+    "observed": true
+  },
+  "preferences": {
+    "goal": "balance",
+    "hide_hairline": 0.5,
+    "styling_effort": "medium"
+  },
+  "face_shape_description": "oval-oblong mixture (illustrative only)",
+  "photo_manifest": {
+    "photos": [
+      {
+        "view": "front",
+        "usable": true,
+        "hairline_visible": true
+      },
+      {
+        "view": "left",
+        "usable": true
+      },
+      {
+        "view": "right",
+        "usable": true
+      },
+      {
+        "view": "back",
+        "usable": true
+      },
+      {
+        "view": "crown",
+        "usable": true
+      }
+    ],
+    "observations": {
+      "hairline_known": true,
+      "lengths_known": true,
+      "current_styling_known": true,
+      "texture_known": true,
+      "back_contour_known": true
+    }
+  }
+}

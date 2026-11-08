@@ -1,0 +1,1367 @@
+{
+  "status": "final",
+  "blockers": [],
+  "analysis": {
+    "face_shape": "oval-oblong mixture (illustrative only)",
+    "face_length_to_cheek_width": 1.42,
+    "temple_to_cheek_width": 0.94,
+    "jaw_to_cheek_width": 0.83,
+    "facial_thirds": {
+      "upper": 0.36,
+      "middle": 0.3,
+      "lower": 0.34
+    },
+    "hairline": "mild symmetric temporal recessions (fictional)",
+    "texture": "straight",
+    "dry_length_basis": "verified conservative natural dry cm"
+  },
+  "method": "prototype 30/25/20/15/10 weighting; not validated attractiveness prediction",
+  "score_weights": {
+    "geometry": 0.3,
+    "hairline": 0.25,
+    "texture_effort": 0.2,
+    "skull": 0.15,
+    "transition": 0.1
+  },
+  "user_goal": "balance",
+  "total_direct_variants": 35,
+  "total_grow_out_variants": 21,
+  "top3": [
+    {
+      "id": "caesar",
+      "name": "Caesar cut",
+      "variant": "standard",
+      "audience": "men",
+      "silhouette_group": "forward-fringe",
+      "length_gate": {
+        "status": "direct",
+        "deficits_cm": {},
+        "unknown_regions": [],
+        "verified_regions": {
+          "top": {
+            "available_min_cm": 6.0,
+            "required_cm": 2.5
+          },
+          "front": {
+            "available_min_cm": 6.0,
+            "required_cm": 2.5
+          },
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 1.5
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 2.5,
+        "front": 2.5,
+        "crown": 1.5
+      },
+      "barber_brief": "Short forward fringe, restrained top height and neat sides.",
+      "style_notes": "Fringe density affects actual forehead coverage.",
+      "barber_length_windows_cm": {
+        "top": {
+          "minimum_for_style": 2.5,
+          "maximum_safe_without_growing": 6.0
+        },
+        "front": {
+          "minimum_for_style": 2.5,
+          "maximum_safe_without_growing": 6.0
+        },
+        "crown": {
+          "minimum_for_style": 1.5,
+          "maximum_safe_without_growing": 5.0
+        }
+      },
+      "barber_length_note": "Each window is a conservative cuttable range, not an exact guard number or final styling target.",
+      "experimental_score": 95.9,
+      "components": {
+        "geometry": 0.948,
+        "hairline": 0.971,
+        "texture_effort": 1.0,
+        "skull": 0.943,
+        "transition": 0.9
+      },
+      "experimental_visual_ratio": 1.344
+    },
+    {
+      "id": "low-taper-textured",
+      "name": "Low taper with textured top (longer textured fringe)",
+      "variant": "textured-fringe",
+      "audience": "men",
+      "silhouette_group": "short-textured",
+      "length_gate": {
+        "status": "direct",
+        "deficits_cm": {},
+        "unknown_regions": [],
+        "verified_regions": {
+          "top": {
+            "available_min_cm": 6.0,
+            "required_cm": 4.0
+          },
+          "front": {
+            "available_min_cm": 6.0,
+            "required_cm": 5.5
+          },
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 3.0
+          },
+          "sides": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.5
+          },
+          "back": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.5
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 4,
+        "front": 5.5,
+        "crown": 3,
+        "sides": 0.5,
+        "back": 0.5
+      },
+      "barber_brief": "Low taper at temples and neckline; keep usable textured front and crown; follow natural part.",
+      "style_notes": "Fade height and hair texture control outcome.",
+      "barber_length_windows_cm": {
+        "top": {
+          "minimum_for_style": 4.0,
+          "maximum_safe_without_growing": 6.0
+        },
+        "front": {
+          "minimum_for_style": 5.5,
+          "maximum_safe_without_growing": 6.0
+        },
+        "crown": {
+          "minimum_for_style": 3.0,
+          "maximum_safe_without_growing": 5.0
+        },
+        "sides": {
+          "minimum_for_style": 0.5,
+          "maximum_safe_without_growing": 1.0
+        },
+        "back": {
+          "minimum_for_style": 0.5,
+          "maximum_safe_without_growing": 1.0
+        }
+      },
+      "barber_length_note": "Each window is a conservative cuttable range, not an exact guard number or final styling target.",
+      "experimental_score": 93.5,
+      "components": {
+        "geometry": 0.886,
+        "hairline": 0.932,
+        "texture_effort": 1.0,
+        "skull": 0.973,
+        "transition": 0.9
+      },
+      "experimental_visual_ratio": 1.403
+    },
+    {
+      "id": "ivy-league",
+      "name": "Ivy League / side part",
+      "variant": "standard",
+      "audience": "men",
+      "silhouette_group": "side-part",
+      "length_gate": {
+        "status": "direct",
+        "deficits_cm": {},
+        "unknown_regions": [],
+        "verified_regions": {
+          "top": {
+            "available_min_cm": 6.0,
+            "required_cm": 4.0
+          },
+          "front": {
+            "available_min_cm": 6.0,
+            "required_cm": 5.0
+          },
+          "sides": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.8
+          },
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 2.5
+          },
+          "back": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.5
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 4,
+        "front": 5,
+        "sides": 0.8,
+        "crown": 2.5,
+        "back": 0.5
+      },
+      "barber_brief": "Scissor top with natural side part, measured low taper and controlled back.",
+      "style_notes": "Side-part direction matters.",
+      "barber_length_windows_cm": {
+        "top": {
+          "minimum_for_style": 4.0,
+          "maximum_safe_without_growing": 6.0
+        },
+        "front": {
+          "minimum_for_style": 5.0,
+          "maximum_safe_without_growing": 6.0
+        },
+        "sides": {
+          "minimum_for_style": 0.8,
+          "maximum_safe_without_growing": 1.0
+        },
+        "crown": {
+          "minimum_for_style": 2.5,
+          "maximum_safe_without_growing": 5.0
+        },
+        "back": {
+          "minimum_for_style": 0.5,
+          "maximum_safe_without_growing": 1.0
+        }
+      },
+      "barber_length_note": "Each window is a conservative cuttable range, not an exact guard number or final styling target.",
+      "experimental_score": 93.3,
+      "components": {
+        "geometry": 0.912,
+        "hairline": 0.892,
+        "texture_effort": 1.0,
+        "skull": 0.978,
+        "transition": 0.9
+      },
+      "experimental_visual_ratio": 1.362
+    }
+  ],
+  "provisional_top3": [],
+  "direct_families": [
+    {
+      "id": "caesar",
+      "name": "Caesar cut",
+      "variant": "standard",
+      "audience": "men",
+      "silhouette_group": "forward-fringe",
+      "length_gate": {
+        "status": "direct",
+        "deficits_cm": {},
+        "unknown_regions": [],
+        "verified_regions": {
+          "top": {
+            "available_min_cm": 6.0,
+            "required_cm": 2.5
+          },
+          "front": {
+            "available_min_cm": 6.0,
+            "required_cm": 2.5
+          },
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 1.5
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 2.5,
+        "front": 2.5,
+        "crown": 1.5
+      },
+      "barber_brief": "Short forward fringe, restrained top height and neat sides.",
+      "style_notes": "Fringe density affects actual forehead coverage.",
+      "barber_length_windows_cm": {
+        "top": {
+          "minimum_for_style": 2.5,
+          "maximum_safe_without_growing": 6.0
+        },
+        "front": {
+          "minimum_for_style": 2.5,
+          "maximum_safe_without_growing": 6.0
+        },
+        "crown": {
+          "minimum_for_style": 1.5,
+          "maximum_safe_without_growing": 5.0
+        }
+      },
+      "barber_length_note": "Each window is a conservative cuttable range, not an exact guard number or final styling target.",
+      "experimental_score": 95.9,
+      "components": {
+        "geometry": 0.948,
+        "hairline": 0.971,
+        "texture_effort": 1.0,
+        "skull": 0.943,
+        "transition": 0.9
+      },
+      "experimental_visual_ratio": 1.344
+    },
+    {
+      "id": "low-taper-textured",
+      "name": "Low taper with textured top (longer textured fringe)",
+      "variant": "textured-fringe",
+      "audience": "men",
+      "silhouette_group": "short-textured",
+      "length_gate": {
+        "status": "direct",
+        "deficits_cm": {},
+        "unknown_regions": [],
+        "verified_regions": {
+          "top": {
+            "available_min_cm": 6.0,
+            "required_cm": 4.0
+          },
+          "front": {
+            "available_min_cm": 6.0,
+            "required_cm": 5.5
+          },
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 3.0
+          },
+          "sides": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.5
+          },
+          "back": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.5
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 4,
+        "front": 5.5,
+        "crown": 3,
+        "sides": 0.5,
+        "back": 0.5
+      },
+      "barber_brief": "Low taper at temples and neckline; keep usable textured front and crown; follow natural part.",
+      "style_notes": "Fade height and hair texture control outcome.",
+      "barber_length_windows_cm": {
+        "top": {
+          "minimum_for_style": 4.0,
+          "maximum_safe_without_growing": 6.0
+        },
+        "front": {
+          "minimum_for_style": 5.5,
+          "maximum_safe_without_growing": 6.0
+        },
+        "crown": {
+          "minimum_for_style": 3.0,
+          "maximum_safe_without_growing": 5.0
+        },
+        "sides": {
+          "minimum_for_style": 0.5,
+          "maximum_safe_without_growing": 1.0
+        },
+        "back": {
+          "minimum_for_style": 0.5,
+          "maximum_safe_without_growing": 1.0
+        }
+      },
+      "barber_length_note": "Each window is a conservative cuttable range, not an exact guard number or final styling target.",
+      "experimental_score": 93.5,
+      "components": {
+        "geometry": 0.886,
+        "hairline": 0.932,
+        "texture_effort": 1.0,
+        "skull": 0.973,
+        "transition": 0.9
+      },
+      "experimental_visual_ratio": 1.403
+    },
+    {
+      "id": "ivy-league",
+      "name": "Ivy League / side part",
+      "variant": "standard",
+      "audience": "men",
+      "silhouette_group": "side-part",
+      "length_gate": {
+        "status": "direct",
+        "deficits_cm": {},
+        "unknown_regions": [],
+        "verified_regions": {
+          "top": {
+            "available_min_cm": 6.0,
+            "required_cm": 4.0
+          },
+          "front": {
+            "available_min_cm": 6.0,
+            "required_cm": 5.0
+          },
+          "sides": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.8
+          },
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 2.5
+          },
+          "back": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.5
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 4,
+        "front": 5,
+        "sides": 0.8,
+        "crown": 2.5,
+        "back": 0.5
+      },
+      "barber_brief": "Scissor top with natural side part, measured low taper and controlled back.",
+      "style_notes": "Side-part direction matters.",
+      "barber_length_windows_cm": {
+        "top": {
+          "minimum_for_style": 4.0,
+          "maximum_safe_without_growing": 6.0
+        },
+        "front": {
+          "minimum_for_style": 5.0,
+          "maximum_safe_without_growing": 6.0
+        },
+        "sides": {
+          "minimum_for_style": 0.8,
+          "maximum_safe_without_growing": 1.0
+        },
+        "crown": {
+          "minimum_for_style": 2.5,
+          "maximum_safe_without_growing": 5.0
+        },
+        "back": {
+          "minimum_for_style": 0.5,
+          "maximum_safe_without_growing": 1.0
+        }
+      },
+      "barber_length_note": "Each window is a conservative cuttable range, not an exact guard number or final styling target.",
+      "experimental_score": 93.3,
+      "components": {
+        "geometry": 0.912,
+        "hairline": 0.892,
+        "texture_effort": 1.0,
+        "skull": 0.978,
+        "transition": 0.9
+      },
+      "experimental_visual_ratio": 1.362
+    },
+    {
+      "id": "crew-cut",
+      "name": "Crew cut (low taper)",
+      "variant": "low-taper",
+      "audience": "men",
+      "silhouette_group": "very-short",
+      "length_gate": {
+        "status": "direct",
+        "deficits_cm": {},
+        "unknown_regions": [],
+        "verified_regions": {
+          "top": {
+            "available_min_cm": 6.0,
+            "required_cm": 2.0
+          },
+          "front": {
+            "available_min_cm": 6.0,
+            "required_cm": 2.5
+          },
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 1.0
+          },
+          "sides": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.4
+          },
+          "back": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.4
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 2,
+        "front": 2.5,
+        "crown": 1,
+        "sides": 0.4,
+        "back": 0.4
+      },
+      "barber_brief": "Short top graduating a little longer forward; inspect natural crown and contour.",
+      "style_notes": "More controlled length than a uniform buzz.",
+      "barber_length_windows_cm": {
+        "top": {
+          "minimum_for_style": 2.0,
+          "maximum_safe_without_growing": 6.0
+        },
+        "front": {
+          "minimum_for_style": 2.5,
+          "maximum_safe_without_growing": 6.0
+        },
+        "crown": {
+          "minimum_for_style": 1.0,
+          "maximum_safe_without_growing": 5.0
+        },
+        "sides": {
+          "minimum_for_style": 0.4,
+          "maximum_safe_without_growing": 1.0
+        },
+        "back": {
+          "minimum_for_style": 0.4,
+          "maximum_safe_without_growing": 1.0
+        }
+      },
+      "barber_length_note": "Each window is a conservative cuttable range, not an exact guard number or final styling target.",
+      "experimental_score": 91.9,
+      "components": {
+        "geometry": 0.896,
+        "hairline": 0.896,
+        "texture_effort": 1.0,
+        "skull": 0.91,
+        "transition": 0.9
+      },
+      "experimental_visual_ratio": 1.388
+    },
+    {
+      "id": "textured-quiff",
+      "name": "Textured quiff (low taper)",
+      "variant": "low-taper",
+      "audience": "men",
+      "silhouette_group": "uplifted",
+      "length_gate": {
+        "status": "direct",
+        "deficits_cm": {},
+        "unknown_regions": [],
+        "verified_regions": {
+          "top": {
+            "available_min_cm": 6.0,
+            "required_cm": 5.0
+          },
+          "front": {
+            "available_min_cm": 6.0,
+            "required_cm": 6.0
+          },
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 3.0
+          },
+          "sides": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.2
+          },
+          "back": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.2
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 5,
+        "front": 6,
+        "crown": 3,
+        "sides": 0.2,
+        "back": 0.2
+      },
+      "barber_brief": "Style forelock up/back; retain adequate front thickness; fade height based on skull.",
+      "style_notes": "Exposes front hairline and increases vertical height.",
+      "barber_length_windows_cm": {
+        "top": {
+          "minimum_for_style": 5.0,
+          "maximum_safe_without_growing": 6.0
+        },
+        "front": {
+          "minimum_for_style": 6.0,
+          "maximum_safe_without_growing": 6.0
+        },
+        "crown": {
+          "minimum_for_style": 3.0,
+          "maximum_safe_without_growing": 5.0
+        },
+        "sides": {
+          "minimum_for_style": 0.2,
+          "maximum_safe_without_growing": 1.0
+        },
+        "back": {
+          "minimum_for_style": 0.2,
+          "maximum_safe_without_growing": 1.0
+        }
+      },
+      "barber_length_note": "Each window is a conservative cuttable range, not an exact guard number or final styling target.",
+      "experimental_score": 89.2,
+      "components": {
+        "geometry": 0.765,
+        "hairline": 0.896,
+        "texture_effort": 1.0,
+        "skull": 0.988,
+        "transition": 0.9
+      },
+      "experimental_visual_ratio": 1.491
+    },
+    {
+      "id": "curly-burst",
+      "name": "Curly top with burst fade",
+      "variant": "standard",
+      "audience": "men",
+      "silhouette_group": "curly-volume",
+      "length_gate": {
+        "status": "direct",
+        "deficits_cm": {},
+        "unknown_regions": [],
+        "verified_regions": {
+          "top": {
+            "available_min_cm": 6.0,
+            "required_cm": 5.0
+          },
+          "front": {
+            "available_min_cm": 6.0,
+            "required_cm": 5.0
+          },
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 5.0
+          },
+          "back": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.8
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 5,
+        "front": 5,
+        "crown": 5,
+        "back": 0.8
+      },
+      "barber_brief": "Burst fade around ear, preserve curl mass on top; measure natural dry curl length.",
+      "style_notes": "Curly/coily preferred; straight texture may require radically different cut.",
+      "barber_length_windows_cm": {
+        "top": {
+          "minimum_for_style": 5.0,
+          "maximum_safe_without_growing": 6.0
+        },
+        "front": {
+          "minimum_for_style": 5.0,
+          "maximum_safe_without_growing": 6.0
+        },
+        "crown": {
+          "minimum_for_style": 5.0,
+          "maximum_safe_without_growing": 5.0
+        },
+        "back": {
+          "minimum_for_style": 0.8,
+          "maximum_safe_without_growing": 1.0
+        }
+      },
+      "barber_length_note": "Each window is a conservative cuttable range, not an exact guard number or final styling target.",
+      "experimental_score": 86.9,
+      "components": {
+        "geometry": 0.907,
+        "hairline": 0.924,
+        "texture_effort": 0.685,
+        "skull": 0.928,
+        "transition": 0.9
+      },
+      "experimental_visual_ratio": 1.354
+    }
+  ],
+  "grow_out": [
+    {
+      "id": "soft-wolf",
+      "name": "Soft wolf cut",
+      "variant": "standard",
+      "audience": "men",
+      "silhouette_group": "long-shag",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 4.0,
+          "front": 4.0,
+          "crown": 4.0,
+          "sides": 6.0,
+          "temples": 6.0,
+          "back": 11.0,
+          "nape": 9.5
+        },
+        "unknown_regions": [],
+        "verified_regions": {}
+      },
+      "min_length_cm": {
+        "top": 10,
+        "front": 10,
+        "crown": 9,
+        "sides": 7,
+        "temples": 7,
+        "back": 12,
+        "nape": 10
+      },
+      "barber_brief": "Long layered weight around face and crown; maintain substantial nape and back length.",
+      "style_notes": "Requires long hair across multiple regions."
+    },
+    {
+      "id": "soft-wolf",
+      "name": "Soft wolf cut (longer front sections)",
+      "variant": "long-fringe",
+      "audience": "men",
+      "silhouette_group": "long-shag",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 4.0,
+          "front": 6.0,
+          "crown": 4.0,
+          "sides": 6.0,
+          "temples": 6.0,
+          "back": 11.0,
+          "nape": 9.5
+        },
+        "unknown_regions": [],
+        "verified_regions": {}
+      },
+      "min_length_cm": {
+        "top": 10,
+        "front": 12.0,
+        "crown": 9,
+        "sides": 7,
+        "temples": 7,
+        "back": 12,
+        "nape": 10
+      },
+      "barber_brief": "Long layered weight around face and crown; maintain substantial nape and back length.",
+      "style_notes": "Requires long hair across multiple regions."
+    },
+    {
+      "id": "bro-flow",
+      "name": "Bro flow",
+      "variant": "standard",
+      "audience": "men",
+      "silhouette_group": "flow",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 6.0,
+          "front": 6.0,
+          "sides": 7.0,
+          "temples": 5.0,
+          "crown": 7.0,
+          "back": 9.0,
+          "nape": 4.5
+        },
+        "unknown_regions": [],
+        "verified_regions": {}
+      },
+      "min_length_cm": {
+        "top": 12,
+        "front": 12,
+        "sides": 8,
+        "temples": 6,
+        "crown": 12,
+        "back": 10,
+        "nape": 5
+      },
+      "barber_brief": "Keep natural backward/side flow with enough hair around ears, crown and nape.",
+      "style_notes": "Long hair cannot be created immediately from a short cut."
+    },
+    {
+      "id": "bro-flow",
+      "name": "Bro flow (longer front sections)",
+      "variant": "long-fringe",
+      "audience": "men",
+      "silhouette_group": "flow",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 6.0,
+          "front": 8.0,
+          "sides": 7.0,
+          "temples": 5.0,
+          "crown": 7.0,
+          "back": 9.0,
+          "nape": 4.5
+        },
+        "unknown_regions": [],
+        "verified_regions": {}
+      },
+      "min_length_cm": {
+        "top": 12,
+        "front": 14.0,
+        "sides": 8,
+        "temples": 6,
+        "crown": 12,
+        "back": 10,
+        "nape": 5
+      },
+      "barber_brief": "Keep natural backward/side flow with enough hair around ears, crown and nape.",
+      "style_notes": "Long hair cannot be created immediately from a short cut."
+    },
+    {
+      "id": "soft-mullet",
+      "name": "Soft modern mullet (low taper)",
+      "variant": "low-taper",
+      "audience": "men",
+      "silhouette_group": "mullet",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "back": 7.2,
+          "nape": 6.5
+        },
+        "unknown_regions": [],
+        "verified_regions": {
+          "top": {
+            "available_min_cm": 6.0,
+            "required_cm": 5.0
+          },
+          "front": {
+            "available_min_cm": 6.0,
+            "required_cm": 5.0
+          },
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 5.0
+          },
+          "sides": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.2
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 5,
+        "front": 5,
+        "crown": 5,
+        "back": 8.2,
+        "nape": 7,
+        "sides": 0.2
+      },
+      "barber_brief": "Preserve back and nape length with soft layered blend; avoid over-fading occiput.",
+      "style_notes": "Requires rear growth, especially at the nape."
+    },
+    {
+      "id": "soft-mullet",
+      "name": "Soft modern mullet",
+      "variant": "standard",
+      "audience": "men",
+      "silhouette_group": "mullet",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "back": 7.0,
+          "nape": 6.5
+        },
+        "unknown_regions": [],
+        "verified_regions": {
+          "top": {
+            "available_min_cm": 6.0,
+            "required_cm": 5.0
+          },
+          "front": {
+            "available_min_cm": 6.0,
+            "required_cm": 5.0
+          },
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 5.0
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 5,
+        "front": 5,
+        "crown": 5,
+        "back": 8,
+        "nape": 7
+      },
+      "barber_brief": "Preserve back and nape length with soft layered blend; avoid over-fading occiput.",
+      "style_notes": "Requires rear growth, especially at the nape."
+    },
+    {
+      "id": "soft-mullet",
+      "name": "Soft modern mullet (longer textured fringe)",
+      "variant": "textured-fringe",
+      "audience": "men",
+      "silhouette_group": "mullet",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "front": 0.5,
+          "back": 7.0,
+          "nape": 6.5
+        },
+        "unknown_regions": [],
+        "verified_regions": {
+          "top": {
+            "available_min_cm": 6.0,
+            "required_cm": 5.0
+          },
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 5.0
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 5,
+        "front": 6.5,
+        "crown": 5,
+        "back": 8,
+        "nape": 7
+      },
+      "barber_brief": "Preserve back and nape length with soft layered blend; avoid over-fading occiput.",
+      "style_notes": "Requires rear growth, especially at the nape."
+    },
+    {
+      "id": "curtains",
+      "name": "Curtains / middle part (longer front sections)",
+      "variant": "long-fringe",
+      "audience": "men",
+      "silhouette_group": "middle-part",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 2.0,
+          "front": 5.0,
+          "temples": 2.0,
+          "sides": 2.0,
+          "crown": 1.0,
+          "back": 2.0
+        },
+        "unknown_regions": [],
+        "verified_regions": {}
+      },
+      "min_length_cm": {
+        "top": 8,
+        "front": 11.0,
+        "temples": 3,
+        "sides": 3,
+        "crown": 6,
+        "back": 3
+      },
+      "barber_brief": "Keep enough length either side of natural center/off-center part; soft taper behind ears.",
+      "style_notes": "Can expose central hairline; side volume increases width."
+    },
+    {
+      "id": "korean-comma",
+      "name": "Korean comma hair (longer front sections)",
+      "variant": "long-fringe",
+      "audience": "men",
+      "silhouette_group": "middle-part",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 1.0,
+          "front": 4.0
+        },
+        "unknown_regions": [],
+        "verified_regions": {
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 5.0
+          },
+          "sides": {
+            "available_min_cm": 1.0,
+            "required_cm": 1.0
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 7,
+        "front": 10.0,
+        "crown": 5,
+        "sides": 1
+      },
+      "barber_brief": "Curve one forelock inward over forehead; keep natural root direction and soft sides.",
+      "style_notes": "Part line and front curl direction are important."
+    },
+    {
+      "id": "pompadour",
+      "name": "Pompadour",
+      "variant": "standard",
+      "audience": "men",
+      "silhouette_group": "uplifted",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 2.0,
+          "front": 4.0,
+          "crown": 1.0
+        },
+        "unknown_regions": [],
+        "verified_regions": {}
+      },
+      "min_length_cm": {
+        "top": 8,
+        "front": 10,
+        "crown": 6
+      },
+      "barber_brief": "Preserve long dense forelock; elevate and sweep back with controlled sides.",
+      "style_notes": "Large vertical increase; sufficient dry front length is essential."
+    },
+    {
+      "id": "pompadour",
+      "name": "Pompadour (low taper)",
+      "variant": "low-taper",
+      "audience": "men",
+      "silhouette_group": "uplifted",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 2.0,
+          "front": 4.0,
+          "crown": 1.0
+        },
+        "unknown_regions": [],
+        "verified_regions": {
+          "sides": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.2
+          },
+          "back": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.2
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 8,
+        "front": 10,
+        "crown": 6,
+        "sides": 0.2,
+        "back": 0.2
+      },
+      "barber_brief": "Preserve long dense forelock; elevate and sweep back with controlled sides.",
+      "style_notes": "Large vertical increase; sufficient dry front length is essential."
+    },
+    {
+      "id": "pompadour",
+      "name": "Pompadour (mid fade)",
+      "variant": "mid-fade",
+      "audience": "men",
+      "silhouette_group": "uplifted",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 2.0,
+          "front": 4.0,
+          "crown": 1.0
+        },
+        "unknown_regions": [],
+        "verified_regions": {}
+      },
+      "min_length_cm": {
+        "top": 8,
+        "front": 10,
+        "crown": 6
+      },
+      "barber_brief": "Preserve long dense forelock; elevate and sweep back with controlled sides.",
+      "style_notes": "Large vertical increase; sufficient dry front length is essential."
+    },
+    {
+      "id": "slick-back",
+      "name": "Slick back",
+      "variant": "standard",
+      "audience": "men",
+      "silhouette_group": "slick-back",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 2.0,
+          "front": 4.0,
+          "sides": 0.5
+        },
+        "unknown_regions": [],
+        "verified_regions": {
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 5.0
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 8,
+        "front": 10,
+        "sides": 1.5,
+        "crown": 5
+      },
+      "barber_brief": "Maintain long forelock and top for back sweep; avoid conflict with crown.",
+      "style_notes": "High frontal exposure and styling effort."
+    },
+    {
+      "id": "slick-back",
+      "name": "Slick back (low taper)",
+      "variant": "low-taper",
+      "audience": "men",
+      "silhouette_group": "slick-back",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 2.0,
+          "front": 4.0,
+          "sides": 0.7
+        },
+        "unknown_regions": [],
+        "verified_regions": {
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 5.0
+          },
+          "back": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.2
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 8,
+        "front": 10,
+        "sides": 1.7,
+        "crown": 5,
+        "back": 0.2
+      },
+      "barber_brief": "Maintain long forelock and top for back sweep; avoid conflict with crown.",
+      "style_notes": "High frontal exposure and styling effort."
+    },
+    {
+      "id": "curtains",
+      "name": "Curtains / middle part",
+      "variant": "standard",
+      "audience": "men",
+      "silhouette_group": "middle-part",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 2.0,
+          "front": 3.0,
+          "temples": 2.0,
+          "sides": 2.0,
+          "crown": 1.0,
+          "back": 2.0
+        },
+        "unknown_regions": [],
+        "verified_regions": {}
+      },
+      "min_length_cm": {
+        "top": 8,
+        "front": 9,
+        "temples": 3,
+        "sides": 3,
+        "crown": 6,
+        "back": 3
+      },
+      "barber_brief": "Keep enough length either side of natural center/off-center part; soft taper behind ears.",
+      "style_notes": "Can expose central hairline; side volume increases width."
+    },
+    {
+      "id": "korean-two-block",
+      "name": "Korean two-block (longer front sections)",
+      "variant": "long-fringe",
+      "audience": "men",
+      "silhouette_group": "two-block",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 1.0,
+          "front": 3.0
+        },
+        "unknown_regions": [],
+        "verified_regions": {
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 5.0
+          },
+          "sides": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.5
+          },
+          "back": {
+            "available_min_cm": 1.0,
+            "required_cm": 1.0
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 7,
+        "front": 9.0,
+        "crown": 5,
+        "sides": 0.5,
+        "back": 1
+      },
+      "barber_brief": "Long overlay on top, short underlying sides/back; shape to natural fall.",
+      "style_notes": "Should not force straight hair silhouette on strong curls."
+    },
+    {
+      "id": "korean-comma",
+      "name": "Korean comma hair",
+      "variant": "standard",
+      "audience": "men",
+      "silhouette_group": "middle-part",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 1.0,
+          "front": 2.0
+        },
+        "unknown_regions": [],
+        "verified_regions": {
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 5.0
+          },
+          "sides": {
+            "available_min_cm": 1.0,
+            "required_cm": 1.0
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 7,
+        "front": 8,
+        "crown": 5,
+        "sides": 1
+      },
+      "barber_brief": "Curve one forelock inward over forehead; keep natural root direction and soft sides.",
+      "style_notes": "Part line and front curl direction are important."
+    },
+    {
+      "id": "korean-comma",
+      "name": "Korean comma hair (low taper)",
+      "variant": "low-taper",
+      "audience": "men",
+      "silhouette_group": "middle-part",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 1.0,
+          "front": 2.0,
+          "sides": 0.2
+        },
+        "unknown_regions": [],
+        "verified_regions": {
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 5.0
+          },
+          "back": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.2
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 7,
+        "front": 8,
+        "crown": 5,
+        "sides": 1.2,
+        "back": 0.2
+      },
+      "barber_brief": "Curve one forelock inward over forehead; keep natural root direction and soft sides.",
+      "style_notes": "Part line and front curl direction are important."
+    },
+    {
+      "id": "korean-two-block",
+      "name": "Korean two-block",
+      "variant": "standard",
+      "audience": "men",
+      "silhouette_group": "two-block",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 1.0,
+          "front": 1.0
+        },
+        "unknown_regions": [],
+        "verified_regions": {
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 5.0
+          },
+          "sides": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.5
+          },
+          "back": {
+            "available_min_cm": 1.0,
+            "required_cm": 1.0
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 7,
+        "front": 7,
+        "crown": 5,
+        "sides": 0.5,
+        "back": 1
+      },
+      "barber_brief": "Long overlay on top, short underlying sides/back; shape to natural fall.",
+      "style_notes": "Should not force straight hair silhouette on strong curls."
+    },
+    {
+      "id": "korean-two-block",
+      "name": "Korean two-block (low taper)",
+      "variant": "low-taper",
+      "audience": "men",
+      "silhouette_group": "two-block",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "top": 1.0,
+          "front": 1.0,
+          "back": 0.2
+        },
+        "unknown_regions": [],
+        "verified_regions": {
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 5.0
+          },
+          "sides": {
+            "available_min_cm": 1.0,
+            "required_cm": 0.7
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 7,
+        "front": 7,
+        "crown": 5,
+        "sides": 0.7,
+        "back": 1.2
+      },
+      "barber_brief": "Long overlay on top, short underlying sides/back; shape to natural fall.",
+      "style_notes": "Should not force straight hair silhouette on strong curls."
+    },
+    {
+      "id": "messy-fringe",
+      "name": "Messy textured fringe (longer textured fringe)",
+      "variant": "textured-fringe",
+      "audience": "men",
+      "silhouette_group": "forward-fringe",
+      "length_gate": {
+        "status": "grow_out",
+        "deficits_cm": {
+          "front": 1.0
+        },
+        "unknown_regions": [],
+        "verified_regions": {
+          "top": {
+            "available_min_cm": 6.0,
+            "required_cm": 5.0
+          },
+          "crown": {
+            "available_min_cm": 5.0,
+            "required_cm": 4.0
+          }
+        }
+      },
+      "min_length_cm": {
+        "top": 5,
+        "front": 7.0,
+        "crown": 4
+      },
+      "barber_brief": "Retain layered forelock and soften transitions; work with cowlick.",
+      "style_notes": "Needs dry length and control at the frontal scalp."
+    }
+  ],
+  "indeterminate": [],
+  "warnings": [
+    "All centimeter lengths must originate from real user measurements or conservatively verified dry-length ranges.",
+    "Scores are provisional editorial rules, not probabilities or objectively proven attractiveness.",
+    "Top recommendations are near-tied; order may change under small model/input adjustments."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "width_px": 1200,
+  "height_px": 1600,
+  "brightness_mean": 229.94,
+  "contrast_std": 50.76,
+  "edge_detail_proxy": 33.58,
+  "heuristic_warnings": [
+    "image is very bright; possible clipping"
+  ],
+  "caveat": "Pixel quality hints only; this is NOT pose detection, face detection, scalp segmentation or calibrated blur measurement."
+}

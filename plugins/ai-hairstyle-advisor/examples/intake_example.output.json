@@ -1,0 +1,21 @@
+{
+  "ready_for_full_review": false,
+  "missing_requests": [
+    {
+      "type": "photo",
+      "view": "hairline",
+      "request": "Send an additional straight-on photo holding your hair back so the full front hairline and both temple corners are visible."
+    }
+  ],
+  "missing_photo_views": [
+    "hairline"
+  ],
+  "accepted_photo_views": [
+    "back",
+    "crown",
+    "front",
+    "left",
+    "right"
+  ],
+  "note": "Photo quality and visibility must be assessed by a vision model or human first; this script reads annotations only."
+}

@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "variants": {
+    "low-taper": {
+      "label": "low taper",
+      "requirements_add_cm": {
+        "sides": 0.2,
+        "back": 0.2
+      },
+      "height_adjust": 0,
+      "side_volume_adjust": 0.02,
+      "fringe_adjust": 0,
+      "exposure_adjust": -0.08,
+      "skull_exposure_adjust": -0.12
+    },
+    "mid-fade": {
+      "label": "mid fade",
+      "requirements_add_cm": {},
+      "height_adjust": 0,
+      "side_volume_adjust": -0.015,
+      "fringe_adjust": 0,
+      "exposure_adjust": 0.03,
+      "skull_exposure_adjust": 0.14
+    },
+    "high-fade": {
+      "label": "high fade",
+      "requirements_add_cm": {},
+      "height_adjust": 0.01,
+      "side_volume_adjust": -0.035,
+      "fringe_adjust": 0,
+      "exposure_adjust": 0.08,
+      "skull_exposure_adjust": 0.3
+    },
+    "burst-fade": {
+      "label": "burst fade",
+      "requirements_add_cm": {},
+      "height_adjust": 0,
+      "side_volume_adjust": -0.01,
+      "fringe_adjust": 0,
+      "exposure_adjust": 0.03,
+      "skull_exposure_adjust": 0.2
+    },
+    "textured-fringe": {
+      "label": "longer textured fringe",
+      "requirements_add_cm": {
+        "front": 1.5
+      },
+      "height_adjust": -0.02,
+      "side_volume_adjust": 0,
+      "fringe_adjust": 0.055,
+      "exposure_adjust": -0.15,
+      "skull_exposure_adjust": 0
+    },
+    "long-fringe": {
+      "label": "longer front sections",
+      "requirements_add_cm": {
+        "front": 2.0
+      },
+      "height_adjust": -0.015,
+      "side_volume_adjust": 0.035,
+      "fringe_adjust": 0.065,
+      "exposure_adjust": -0.07,
+      "skull_exposure_adjust": -0.04
+    }
+  }
+}

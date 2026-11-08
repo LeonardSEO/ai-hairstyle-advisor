@@ -1,0 +1,37 @@
+{
+  "unit": "projected pixel ratios only",
+  "status": "measured_2d",
+  "coordinate_uncertainty_px": 5.0,
+  "ratios": {
+    "face_length_to_cheek_width": 1.3491,
+    "temple_to_cheek_width": 0.9245,
+    "jaw_to_cheek_width": 0.8302
+  },
+  "ratio_sensitivity_bounds": {
+    "face_length_to_cheek_width": [
+      1.3056,
+      1.3942
+    ],
+    "temple_to_cheek_width": [
+      0.8889,
+      0.9615
+    ],
+    "jaw_to_cheek_width": [
+      0.7963,
+      0.8654
+    ]
+  },
+  "warnings": [
+    "apparent 2D symmetry is highly sensitive to pose and camera perspective"
+  ],
+  "physical_ear_chin_cm": null,
+  "john_frieda_short_hair_heuristic": null,
+  "facial_thirds": {
+    "upper": 0.2937,
+    "middle": 0.3077,
+    "lower": 0.3986
+  },
+  "facial_thirds_error": 0.1049,
+  "suggested_fringe_cover_px_experimental": 0,
+  "projected_cheek_asymmetry": 0.0
+}

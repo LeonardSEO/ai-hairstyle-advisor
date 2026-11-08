@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+# Never commit uploaded user photographs or real assessments
+private-photos/
+user-photos/
+user-analysis/
+local-output/
+*.local.json

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Hair profile with measurement arc and scissors">
+<circle cx="256" cy="256" r="220" fill="#042b32"/>
+<path d="M89 354 A204 204 0 1 1 437 355" fill="none" stroke="#26e4c5" stroke-width="22" stroke-linecap="round"/>
+<path d="M143 240 Q136 151 230 116 Q337 70 388 159 Q401 183 388 210 L402 262 L376 277 L368 319 Q361 346 334 348 L313 348 L303 417 L180 417 Q197 371 171 343 Q136 306 143 240" fill="#f4f1e8"/>
+<path d="M133 242 Q120 119 256 100 Q347 95 388 174 Q333 156 300 178 Q270 148 231 182 Q188 171 160 239 Z" fill="#063a43"/>
+<path d="M309 225 L367 225 M302 275 L376 275 M296 327 L366 327" stroke="#22dec1" stroke-width="5" stroke-dasharray="8 10"/>
+<circle cx="373" cy="225" r="10" fill="#26e4c5"/><circle cx="382" cy="275" r="10" fill="#26e4c5"/><circle cx="370" cy="327" r="10" fill="#26e4c5"/>
+<path d="M101 393 L217 315 M103 315 L215 394" stroke="#f4f1e8" stroke-width="16" stroke-linecap="round"/>
+<circle cx="91" cy="401" r="25" fill="none" stroke="#f4f1e8" stroke-width="12"/><circle cx="91" cy="307" r="25" fill="none" stroke="#f4f1e8" stroke-width="12"/>
+</svg>

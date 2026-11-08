@@ -1,0 +1,948 @@
+{
+  "version": "1.0",
+  "length_measurement": "conservative natural dry usable cm",
+  "evidence": "editorial heuristics, not validated normative requirements",
+  "styles": [
+    {
+      "id": "low-taper-textured",
+      "name": "Low taper with textured top",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 4,
+        "front": 4,
+        "crown": 3,
+        "sides": 0.5,
+        "back": 0.5
+      },
+      "silhouette": {
+        "height": 0.1,
+        "side_volume_each": 0.015,
+        "fringe_cover": 0.0
+      },
+      "hairline_exposure": 0.72,
+      "skull_exposure": 0.18,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "low-taper",
+        "textured-fringe"
+      ],
+      "barber_brief": "Low taper at temples and neckline; keep usable textured front and crown; follow natural part.",
+      "notes": "Fade height and hair texture control outcome.",
+      "silhouette_group": "short-textured"
+    },
+    {
+      "id": "textured-crop",
+      "name": "Textured crop",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 3,
+        "front": 2.5,
+        "crown": 2
+      },
+      "silhouette": {
+        "height": 0.045,
+        "side_volume_each": 0.012,
+        "fringe_cover": 0.075
+      },
+      "hairline_exposure": 0.26,
+      "skull_exposure": 0.26,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "low",
+      "allowed_variants": [
+        "low-taper",
+        "mid-fade",
+        "textured-fringe"
+      ],
+      "barber_brief": "Short textured top with forward optional fringe; do not overthin sparse hair.",
+      "notes": "Low front exposure when fringe is opaque.",
+      "silhouette_group": "forward-fringe"
+    },
+    {
+      "id": "modern-buzz",
+      "name": "Modern tailored buzzcut",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 0.5,
+        "front": 0.5,
+        "crown": 0.5,
+        "sides": 0.2,
+        "back": 0.2
+      },
+      "silhouette": {
+        "height": 0.012,
+        "side_volume_each": 0,
+        "fringe_cover": 0
+      },
+      "hairline_exposure": 0.98,
+      "skull_exposure": 0.96,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "low",
+      "allowed_variants": [
+        "low-taper",
+        "mid-fade"
+      ],
+      "barber_brief": "Use uniform close-cut or slightly longer top; inspect scalp contour before fade.",
+      "notes": "Scalp and visible hairline dominate silhouette.",
+      "silhouette_group": "very-short"
+    },
+    {
+      "id": "french-crop",
+      "name": "French crop",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 3,
+        "front": 3,
+        "crown": 2
+      },
+      "silhouette": {
+        "height": 0.03,
+        "side_volume_each": 0.012,
+        "fringe_cover": 0.11
+      },
+      "hairline_exposure": 0.24,
+      "skull_exposure": 0.3,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "low",
+      "allowed_variants": [
+        "low-taper",
+        "textured-fringe"
+      ],
+      "barber_brief": "Forward textured short fringe, short sides, retain crown control.",
+      "notes": "Requires enough dry front hair for fringe.",
+      "silhouette_group": "forward-fringe"
+    },
+    {
+      "id": "curtains",
+      "name": "Curtains / middle part",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 8,
+        "front": 9,
+        "temples": 3,
+        "sides": 3,
+        "crown": 6,
+        "back": 3
+      },
+      "silhouette": {
+        "height": 0.06,
+        "side_volume_each": 0.095,
+        "fringe_cover": 0.055
+      },
+      "hairline_exposure": 0.65,
+      "skull_exposure": 0.1,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "long-fringe"
+      ],
+      "barber_brief": "Keep enough length either side of natural center/off-center part; soft taper behind ears.",
+      "notes": "Can expose central hairline; side volume increases width.",
+      "silhouette_group": "middle-part"
+    },
+    {
+      "id": "soft-mullet",
+      "name": "Soft modern mullet",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 5,
+        "front": 5,
+        "crown": 5,
+        "back": 8,
+        "nape": 7
+      },
+      "silhouette": {
+        "height": 0.095,
+        "side_volume_each": 0.04,
+        "fringe_cover": 0.03
+      },
+      "hairline_exposure": 0.69,
+      "skull_exposure": 0.25,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "low-taper",
+        "textured-fringe"
+      ],
+      "barber_brief": "Preserve back and nape length with soft layered blend; avoid over-fading occiput.",
+      "notes": "Requires rear growth, especially at the nape.",
+      "silhouette_group": "mullet"
+    },
+    {
+      "id": "korean-two-block",
+      "name": "Korean two-block",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 7,
+        "front": 7,
+        "crown": 5,
+        "sides": 0.5,
+        "back": 1
+      },
+      "silhouette": {
+        "height": 0.1,
+        "side_volume_each": 0.07,
+        "fringe_cover": 0.08
+      },
+      "hairline_exposure": 0.35,
+      "skull_exposure": 0.18,
+      "preferred_textures": [
+        "straight",
+        "wavy"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "low-taper",
+        "long-fringe"
+      ],
+      "barber_brief": "Long overlay on top, short underlying sides/back; shape to natural fall.",
+      "notes": "Should not force straight hair silhouette on strong curls.",
+      "silhouette_group": "two-block"
+    },
+    {
+      "id": "soft-wolf",
+      "name": "Soft wolf cut",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 10,
+        "front": 10,
+        "crown": 9,
+        "sides": 7,
+        "temples": 7,
+        "back": 12,
+        "nape": 10
+      },
+      "silhouette": {
+        "height": 0.11,
+        "side_volume_each": 0.13,
+        "fringe_cover": 0.1
+      },
+      "hairline_exposure": 0.45,
+      "skull_exposure": 0.08,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "high",
+      "allowed_variants": [
+        "long-fringe"
+      ],
+      "barber_brief": "Long layered weight around face and crown; maintain substantial nape and back length.",
+      "notes": "Requires long hair across multiple regions.",
+      "silhouette_group": "long-shag"
+    },
+    {
+      "id": "textured-quiff",
+      "name": "Textured quiff",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 5,
+        "front": 6,
+        "crown": 3
+      },
+      "silhouette": {
+        "height": 0.19,
+        "side_volume_each": 0.02,
+        "fringe_cover": 0
+      },
+      "hairline_exposure": 0.95,
+      "skull_exposure": 0.2,
+      "preferred_textures": [
+        "straight",
+        "wavy"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "low-taper",
+        "mid-fade"
+      ],
+      "barber_brief": "Style forelock up/back; retain adequate front thickness; fade height based on skull.",
+      "notes": "Exposes front hairline and increases vertical height.",
+      "silhouette_group": "uplifted"
+    },
+    {
+      "id": "ivy-league",
+      "name": "Ivy League / side part",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 4,
+        "front": 5,
+        "sides": 0.8,
+        "crown": 2.5,
+        "back": 0.5
+      },
+      "silhouette": {
+        "height": 0.065,
+        "side_volume_each": 0.045,
+        "fringe_cover": 0
+      },
+      "hairline_exposure": 0.9,
+      "skull_exposure": 0.15,
+      "preferred_textures": [
+        "straight",
+        "wavy"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "low-taper"
+      ],
+      "barber_brief": "Scissor top with natural side part, measured low taper and controlled back.",
+      "notes": "Side-part direction matters.",
+      "silhouette_group": "side-part"
+    },
+    {
+      "id": "crew-cut",
+      "name": "Crew cut",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 2,
+        "front": 2.5,
+        "crown": 1,
+        "sides": 0.2,
+        "back": 0.2
+      },
+      "silhouette": {
+        "height": 0.04,
+        "side_volume_each": 0.006,
+        "fringe_cover": 0
+      },
+      "hairline_exposure": 0.95,
+      "skull_exposure": 0.72,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "low",
+      "allowed_variants": [
+        "low-taper",
+        "mid-fade"
+      ],
+      "barber_brief": "Short top graduating a little longer forward; inspect natural crown and contour.",
+      "notes": "More controlled length than a uniform buzz.",
+      "silhouette_group": "very-short"
+    },
+    {
+      "id": "caesar",
+      "name": "Caesar cut",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 2.5,
+        "front": 2.5,
+        "crown": 1.5
+      },
+      "silhouette": {
+        "height": 0.02,
+        "side_volume_each": 0.006,
+        "fringe_cover": 0.08
+      },
+      "hairline_exposure": 0.24,
+      "skull_exposure": 0.38,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "low",
+      "allowed_variants": [
+        "low-taper"
+      ],
+      "barber_brief": "Short forward fringe, restrained top height and neat sides.",
+      "notes": "Fringe density affects actual forehead coverage.",
+      "silhouette_group": "forward-fringe"
+    },
+    {
+      "id": "messy-fringe",
+      "name": "Messy textured fringe",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 5,
+        "front": 5.5,
+        "crown": 4
+      },
+      "silhouette": {
+        "height": 0.045,
+        "side_volume_each": 0.045,
+        "fringe_cover": 0.155
+      },
+      "hairline_exposure": 0.17,
+      "skull_exposure": 0.2,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "low-taper",
+        "textured-fringe"
+      ],
+      "barber_brief": "Retain layered forelock and soften transitions; work with cowlick.",
+      "notes": "Needs dry length and control at the frontal scalp.",
+      "silhouette_group": "forward-fringe"
+    },
+    {
+      "id": "curly-burst",
+      "name": "Curly top with burst fade",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 5,
+        "front": 5,
+        "crown": 5,
+        "back": 0.8
+      },
+      "silhouette": {
+        "height": 0.16,
+        "side_volume_each": 0.065,
+        "fringe_cover": 0.05
+      },
+      "hairline_exposure": 0.63,
+      "skull_exposure": 0.48,
+      "preferred_textures": [
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "burst-fade",
+        "low-taper"
+      ],
+      "barber_brief": "Burst fade around ear, preserve curl mass on top; measure natural dry curl length.",
+      "notes": "Curly/coily preferred; straight texture may require radically different cut.",
+      "silhouette_group": "curly-volume"
+    },
+    {
+      "id": "slick-back",
+      "name": "Slick back",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 8,
+        "front": 10,
+        "sides": 1.5,
+        "crown": 5
+      },
+      "silhouette": {
+        "height": 0.11,
+        "side_volume_each": 0.038,
+        "fringe_cover": 0
+      },
+      "hairline_exposure": 1.0,
+      "skull_exposure": 0.17,
+      "preferred_textures": [
+        "straight",
+        "wavy"
+      ],
+      "styling_effort": "high",
+      "allowed_variants": [
+        "low-taper"
+      ],
+      "barber_brief": "Maintain long forelock and top for back sweep; avoid conflict with crown.",
+      "notes": "High frontal exposure and styling effort.",
+      "silhouette_group": "slick-back"
+    },
+    {
+      "id": "short-back-sides",
+      "name": "Short back and sides",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 3,
+        "front": 3,
+        "crown": 2,
+        "sides": 0.2,
+        "back": 0.2
+      },
+      "silhouette": {
+        "height": 0.07,
+        "side_volume_each": 0.015,
+        "fringe_cover": 0
+      },
+      "hairline_exposure": 0.87,
+      "skull_exposure": 0.44,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "low",
+      "allowed_variants": [
+        "low-taper",
+        "mid-fade",
+        "high-fade"
+      ],
+      "barber_brief": "Short back/sides and controllable top; adjust clipper taper to skull contour.",
+      "notes": "Adapt fade placement to head shape.",
+      "silhouette_group": "short-textured"
+    },
+    {
+      "id": "bro-flow",
+      "name": "Bro flow",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 12,
+        "front": 12,
+        "sides": 8,
+        "temples": 6,
+        "crown": 12,
+        "back": 10,
+        "nape": 5
+      },
+      "silhouette": {
+        "height": 0.075,
+        "side_volume_each": 0.12,
+        "fringe_cover": 0
+      },
+      "hairline_exposure": 0.95,
+      "skull_exposure": 0.02,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "long-fringe"
+      ],
+      "barber_brief": "Keep natural backward/side flow with enough hair around ears, crown and nape.",
+      "notes": "Long hair cannot be created immediately from a short cut.",
+      "silhouette_group": "flow"
+    },
+    {
+      "id": "edgar",
+      "name": "Edgar / blunt fringe",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 2.5,
+        "front": 2.5,
+        "crown": 2.5
+      },
+      "silhouette": {
+        "height": 0.025,
+        "side_volume_each": 0.012,
+        "fringe_cover": 0.12
+      },
+      "hairline_exposure": 0.14,
+      "skull_exposure": 0.3,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "mid-fade",
+        "high-fade"
+      ],
+      "barber_brief": "Clean horizontal textured/frontal edge and short taper; confirm fringe suits growth pattern.",
+      "notes": "Hard forehead line can visually shorten upper facial third.",
+      "silhouette_group": "forward-fringe"
+    },
+    {
+      "id": "pompadour",
+      "name": "Pompadour",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 8,
+        "front": 10,
+        "crown": 6
+      },
+      "silhouette": {
+        "height": 0.27,
+        "side_volume_each": 0.025,
+        "fringe_cover": 0
+      },
+      "hairline_exposure": 1.0,
+      "skull_exposure": 0.23,
+      "preferred_textures": [
+        "straight",
+        "wavy"
+      ],
+      "styling_effort": "high",
+      "allowed_variants": [
+        "low-taper",
+        "mid-fade"
+      ],
+      "barber_brief": "Preserve long dense forelock; elevate and sweep back with controlled sides.",
+      "notes": "Large vertical increase; sufficient dry front length is essential.",
+      "silhouette_group": "uplifted"
+    },
+    {
+      "id": "korean-comma",
+      "name": "Korean comma hair",
+      "audience": "men",
+      "min_length_cm": {
+        "top": 7,
+        "front": 8,
+        "crown": 5,
+        "sides": 1
+      },
+      "silhouette": {
+        "height": 0.105,
+        "side_volume_each": 0.068,
+        "fringe_cover": 0.08
+      },
+      "hairline_exposure": 0.68,
+      "skull_exposure": 0.15,
+      "preferred_textures": [
+        "straight",
+        "wavy"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "low-taper",
+        "long-fringe"
+      ],
+      "barber_brief": "Curve one forelock inward over forehead; keep natural root direction and soft sides.",
+      "notes": "Part line and front curl direction are important.",
+      "silhouette_group": "middle-part"
+    },
+    {
+      "id": "pixie",
+      "name": "Pixie cut",
+      "audience": "women",
+      "min_length_cm": {
+        "top": 3,
+        "front": 3,
+        "crown": 2,
+        "sides": 0.4,
+        "back": 0.4
+      },
+      "silhouette": {
+        "height": 0.09,
+        "side_volume_each": 0.014,
+        "fringe_cover": 0.04
+      },
+      "hairline_exposure": 0.8,
+      "skull_exposure": 0.68,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "low-taper",
+        "textured-fringe"
+      ],
+      "barber_brief": "Short soft side layering; preserve shape where skull contour requires.",
+      "notes": "2.25-inch rule is only a weak styling heuristic.",
+      "silhouette_group": "pixie"
+    },
+    {
+      "id": "bixie",
+      "name": "Bixie / pixie bob",
+      "audience": "women",
+      "min_length_cm": {
+        "top": 6,
+        "front": 7,
+        "crown": 5,
+        "sides": 4,
+        "back": 4
+      },
+      "silhouette": {
+        "height": 0.09,
+        "side_volume_each": 0.085,
+        "fringe_cover": 0.04
+      },
+      "hairline_exposure": 0.75,
+      "skull_exposure": 0.16,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "long-fringe"
+      ],
+      "barber_brief": "Keep bob-like perimeter with pixie texture; soft side layers.",
+      "notes": "Requires sufficient side/back length.",
+      "silhouette_group": "bixie"
+    },
+    {
+      "id": "blunt-bob",
+      "name": "Blunt bob",
+      "audience": "women",
+      "min_length_cm": {
+        "top": 15,
+        "front": 16,
+        "crown": 15,
+        "sides": 14,
+        "back": 14,
+        "nape": 12
+      },
+      "silhouette": {
+        "height": 0.025,
+        "side_volume_each": 0.105,
+        "fringe_cover": 0
+      },
+      "hairline_exposure": 0.88,
+      "skull_exposure": 0.02,
+      "preferred_textures": [
+        "straight",
+        "wavy"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [],
+      "barber_brief": "Cut perimeter at agreed chin/neck level; avoid assuming a specific jaw effect.",
+      "notes": "This form needs substantial dry length in all regions.",
+      "silhouette_group": "bob"
+    },
+    {
+      "id": "lob",
+      "name": "Long bob / lob",
+      "audience": "women",
+      "min_length_cm": {
+        "top": 21,
+        "front": 22,
+        "crown": 21,
+        "sides": 19,
+        "back": 19,
+        "nape": 17
+      },
+      "silhouette": {
+        "height": 0.025,
+        "side_volume_each": 0.125,
+        "fringe_cover": 0
+      },
+      "hairline_exposure": 0.9,
+      "skull_exposure": 0.02,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [],
+      "barber_brief": "Define perimeter below jaw with face-framing details appropriate to texture.",
+      "notes": "Absolute lengths vary with head dimensions and style.",
+      "silhouette_group": "bob"
+    },
+    {
+      "id": "curtain-bangs",
+      "name": "Curtain bangs",
+      "audience": "women",
+      "min_length_cm": {
+        "top": 12,
+        "front": 9,
+        "crown": 12,
+        "sides": 10,
+        "back": 10
+      },
+      "silhouette": {
+        "height": 0.045,
+        "side_volume_each": 0.095,
+        "fringe_cover": 0.1
+      },
+      "hairline_exposure": 0.58,
+      "skull_exposure": 0.05,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "long-fringe"
+      ],
+      "barber_brief": "Face-frame from parting with front sections, preserve outer perimeter.",
+      "notes": "Typically combined with longer hair.",
+      "silhouette_group": "fringed-long"
+    },
+    {
+      "id": "full-fringe",
+      "name": "Full fringe / bangs",
+      "audience": "women",
+      "min_length_cm": {
+        "top": 10,
+        "front": 7,
+        "crown": 10,
+        "sides": 10,
+        "back": 10
+      },
+      "silhouette": {
+        "height": 0.02,
+        "side_volume_each": 0.09,
+        "fringe_cover": 0.16
+      },
+      "hairline_exposure": 0.15,
+      "skull_exposure": 0.05,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "long-fringe"
+      ],
+      "barber_brief": "Build even wearable fringe, assess natural cowlick and coverage density.",
+      "notes": "Only partly hides forehead when hair is sparse.",
+      "silhouette_group": "fringed-long"
+    },
+    {
+      "id": "butterfly",
+      "name": "Butterfly layers",
+      "audience": "women",
+      "min_length_cm": {
+        "top": 20,
+        "front": 16,
+        "crown": 18,
+        "sides": 18,
+        "back": 22,
+        "nape": 19
+      },
+      "silhouette": {
+        "height": 0.09,
+        "side_volume_each": 0.115,
+        "fringe_cover": 0.045
+      },
+      "hairline_exposure": 0.75,
+      "skull_exposure": 0.03,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly"
+      ],
+      "styling_effort": "high",
+      "allowed_variants": [],
+      "barber_brief": "Long cascading face-framing layers, preserve length behind.",
+      "notes": "Needs extensive existing hair.",
+      "silhouette_group": "long-layered"
+    },
+    {
+      "id": "shag-wolf",
+      "name": "Shag / wolf cut",
+      "audience": "women",
+      "min_length_cm": {
+        "top": 12,
+        "front": 10,
+        "crown": 12,
+        "sides": 11,
+        "back": 15,
+        "nape": 13
+      },
+      "silhouette": {
+        "height": 0.13,
+        "side_volume_each": 0.15,
+        "fringe_cover": 0.09
+      },
+      "hairline_exposure": 0.51,
+      "skull_exposure": 0.1,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [
+        "long-fringe"
+      ],
+      "barber_brief": "Layer crown/sides with long texture; respect curls and natural volume.",
+      "notes": "Side and back lengths required.",
+      "silhouette_group": "long-shag"
+    },
+    {
+      "id": "long-layers",
+      "name": "Long layered hair",
+      "audience": "women",
+      "min_length_cm": {
+        "top": 24,
+        "front": 23,
+        "crown": 24,
+        "sides": 23,
+        "back": 25,
+        "nape": 22
+      },
+      "silhouette": {
+        "height": 0.06,
+        "side_volume_each": 0.13,
+        "fringe_cover": 0
+      },
+      "hairline_exposure": 0.92,
+      "skull_exposure": 0.01,
+      "preferred_textures": [
+        "straight",
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [],
+      "barber_brief": "Create graded layers while keeping significant length through nape.",
+      "notes": "Only achievable after growing out if currently short.",
+      "silhouette_group": "long-layered"
+    },
+    {
+      "id": "curly-bob",
+      "name": "Curly bob",
+      "audience": "women",
+      "min_length_cm": {
+        "top": 12,
+        "front": 11,
+        "crown": 12,
+        "sides": 11,
+        "back": 11,
+        "nape": 9
+      },
+      "silhouette": {
+        "height": 0.06,
+        "side_volume_each": 0.17,
+        "fringe_cover": 0.04
+      },
+      "hairline_exposure": 0.75,
+      "skull_exposure": 0.04,
+      "preferred_textures": [
+        "wavy",
+        "curly",
+        "coily"
+      ],
+      "styling_effort": "medium",
+      "allowed_variants": [],
+      "barber_brief": "Cut and evaluate dry curl geometry; account for actual shrinkage.",
+      "notes": "Natural dry length controls feasibility.",
+      "silhouette_group": "curly-bob"
+    }
+  ]
+}
