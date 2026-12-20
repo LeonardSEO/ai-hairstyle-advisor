@@ -13,7 +13,7 @@ for ent in mp['plugins']:
     assert ent['name']==manifest['name'] and re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',manifest['name'])
     assert (p/manifest['icon']).is_file()
     assert (p/'skills'/'hairstyle-advisor'/'SKILL.md').is_file()
-    assert 'MIT'==manifest['license'] and all(manifest.get(k,'').startswith('https://') for k in ('documentationUrl','supportUrl','privacyPolicyUrl','termsOfServiceUrl'))
+    assert 'LicenseRef-MITNC-1.0'==manifest['license'] and all(manifest.get(k,'').startswith('https://') for k in ('documentationUrl','supportUrl','privacyPolicyUrl','termsOfServiceUrl'))
     txt=(p/'skills'/'hairstyle-advisor'/'SKILL.md').read_text()
     for match in re.finditer(r'\]\((\.\./\.\./[^)]+)\)',txt):
         assert (p/'skills'/'hairstyle-advisor'/match.group(1)).resolve().is_file(), match.group(1)

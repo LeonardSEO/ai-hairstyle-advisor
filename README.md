@@ -2,7 +2,7 @@
 
 ![AI Hairstyle Advisor identity banner](banner.png)
 
-An open-source Claude skill-only plugin that examines user-supplied hairstyle/head photos, requests only genuinely missing views, analyzes visible facial proportions and current dry hair length, then recommends **up to three immediately achievable** cuts with a transparent experimental ranking. Includes 20 men's style families and 10 women's families.
+A source-available Claude skill-only plugin that examines user-supplied hairstyle/head photos, requests only genuinely missing views, analyzes visible facial proportions and current dry hair length, then recommends **up to three immediately achievable** cuts with a transparent experimental ranking. Includes 20 men's style families and 10 women's families.
 
 ## Install from GitHub (Claude Chat / Cowork)
 
@@ -70,4 +70,4 @@ No real users' portraits belong in this repository. The included illustration is
 
 ## License
 
-MIT. See [LICENSE](LICENSE). This repo is an independent community project and is not affiliated with Anthropic or OpenAI.
+MITNC-1.0. See [LICENSE](LICENSE). This repo is an independent community project and is not affiliated with Anthropic or OpenAI.
